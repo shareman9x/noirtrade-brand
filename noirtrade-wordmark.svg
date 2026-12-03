@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 80" width="416" height="80">
+  <title>Noirtrade wordmark</title>
+  <g fill="none" stroke="#101318" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter">
+  <g transform="translate(8.0,14)"><path d="M0,56.0 L0,0 L40,56.0 L40,0"/></g>
+  <g transform="translate(52.0,14)"><circle cx="24" cy="28.0" r="24.0"/></g>
+  <g transform="translate(104.0,14)"><path d="M20,0 L20,56.0"/></g>
+  <g transform="translate(148.0,14)"><path d="M0,56.0 L0,0 L20,0 A16,16 0 0,1 20,32 L0,32 M20,32 L36,56.0"/></g>
+  <g transform="translate(192.0,14)"><path d="M0,0 L40,0 M20,0 L20,56.0"/></g>
+  <g transform="translate(236.0,14)"><path d="M0,56.0 L0,0 L20,0 A16,16 0 0,1 20,32 L0,32 M20,32 L36,56.0"/></g>
+  <g transform="translate(280.0,14)"><path d="M0,56.0 L20,0 L40,56.0 M5,40 L35,40"/></g>
+  <g transform="translate(324.0,14)"><path d="M0,56.0 L0,0 L14,0 A28,28 0 0,1 14,56.0 L0,56.0"/></g>
+  <g transform="translate(374.0,14)"><path d="M0,0 L0,56.0 L32,56.0 M0,0 L32,0 M0,28.0 L24,28.0"/></g>
+  </g>
+</svg>
